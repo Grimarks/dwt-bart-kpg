@@ -1,0 +1,555 @@
+table,row,column,value
+Table 3,KP20k / F1@5,BART,2.73 ± 0.03
+Table 3,KP20k / F1@5,Topic label,2.72 ± 0.05
+Table 3,KP20k / F1@5,Shuffled topic,2.72 ± 0.02
+Table 3,KP20k / F1@5,DWT-BART (keyphrases only),3.75 ± 0.02
+Table 3,KP20k / F1@5,DWT-BART,4.11 ± 0.09
+Table 3,KP20k / F1@M,BART,5.02 ± 0.05
+Table 3,KP20k / F1@M,Topic label,4.99 ± 0.07
+Table 3,KP20k / F1@M,Shuffled topic,4.94 ± 0.03
+Table 3,KP20k / F1@M,DWT-BART (keyphrases only),6.74 ± 0.05
+Table 3,KP20k / F1@M,DWT-BART,7.26 ± 0.17
+Table 3,Inspec / F1@5,BART,1.24 ± 0.09
+Table 3,Inspec / F1@5,Topic label,1.28 ± 0.28
+Table 3,Inspec / F1@5,Shuffled topic,1.41 ± 0.24
+Table 3,Inspec / F1@5,DWT-BART (keyphrases only),1.29 ± 0.12
+Table 3,Inspec / F1@5,DWT-BART,1.47 ± 0.22
+Table 3,Inspec / F1@M,BART,2.06 ± 0.13
+Table 3,Inspec / F1@M,Topic label,2.34 ± 0.54
+Table 3,Inspec / F1@M,Shuffled topic,2.48 ± 0.37
+Table 3,Inspec / F1@M,DWT-BART (keyphrases only),2.37 ± 0.33
+Table 3,Inspec / F1@M,DWT-BART,2.63 ± 0.25
+Table 3,Krapivin-400 / F1@5,BART,4.35 ± 0.02
+Table 3,Krapivin-400 / F1@5,Topic label,4.14 ± 0.13
+Table 3,Krapivin-400 / F1@5,Shuffled topic,4.16 ± 0.35
+Table 3,Krapivin-400 / F1@5,DWT-BART (keyphrases only),5.04 ± 0.23
+Table 3,Krapivin-400 / F1@5,DWT-BART,5.00 ± 0.14
+Table 3,Krapivin-400 / F1@M,BART,7.17 ± 0.18
+Table 3,Krapivin-400 / F1@M,Topic label,6.75 ± 0.16
+Table 3,Krapivin-400 / F1@M,Shuffled topic,6.93 ± 0.60
+Table 3,Krapivin-400 / F1@M,DWT-BART (keyphrases only),8.31 ± 0.34
+Table 3,Krapivin-400 / F1@M,DWT-BART,8.23 ± 0.25
+Table 3,Krapivin-397 / F1@5,BART,4.39 ± 0.02
+Table 3,Krapivin-397 / F1@5,Topic label,4.18 ± 0.13
+Table 3,Krapivin-397 / F1@5,Shuffled topic,4.19 ± 0.35
+Table 3,Krapivin-397 / F1@5,DWT-BART (keyphrases only),5.07 ± 0.23
+Table 3,Krapivin-397 / F1@5,DWT-BART,5.04 ± 0.14
+Table 3,Krapivin-397 / F1@M,BART,7.22 ± 0.18
+Table 3,Krapivin-397 / F1@M,Topic label,6.80 ± 0.16
+Table 3,Krapivin-397 / F1@M,Shuffled topic,6.98 ± 0.60
+Table 3,Krapivin-397 / F1@M,DWT-BART (keyphrases only),8.37 ± 0.34
+Table 3,Krapivin-397 / F1@M,DWT-BART,8.30 ± 0.25
+Table 3,NUS / F1@5,BART,3.58 ± 0.50
+Table 3,NUS / F1@5,Topic label,3.48 ± 0.58
+Table 3,NUS / F1@5,Shuffled topic,3.11 ± 0.29
+Table 3,NUS / F1@5,DWT-BART (keyphrases only),3.90 ± 0.39
+Table 3,NUS / F1@5,DWT-BART,4.80 ± 0.21
+Table 3,NUS / F1@M,BART,5.61 ± 0.95
+Table 3,NUS / F1@M,Topic label,5.50 ± 1.00
+Table 3,NUS / F1@M,Shuffled topic,4.70 ± 0.44
+Table 3,NUS / F1@M,DWT-BART (keyphrases only),6.11 ± 0.59
+Table 3,NUS / F1@M,DWT-BART,7.60 ± 0.28
+Table 3,SemEval-2010 / F1@5,BART,2.33 ± 0.18
+Table 3,SemEval-2010 / F1@5,Topic label,2.05 ± 0.43
+Table 3,SemEval-2010 / F1@5,Shuffled topic,2.23 ± 0.04
+Table 3,SemEval-2010 / F1@5,DWT-BART (keyphrases only),1.90 ± 0.28
+Table 3,SemEval-2010 / F1@5,DWT-BART,2.36 ± 0.58
+Table 3,SemEval-2010 / F1@M,BART,3.09 ± 0.20
+Table 3,SemEval-2010 / F1@M,Topic label,2.81 ± 0.45
+Table 3,SemEval-2010 / F1@M,Shuffled topic,2.97 ± 0.07
+Table 3,SemEval-2010 / F1@M,DWT-BART (keyphrases only),2.52 ± 0.34
+Table 3,SemEval-2010 / F1@M,DWT-BART,3.06 ± 0.74
+Table 4,KP20k / F1@5,BART,26.18 ± 0.13
+Table 4,KP20k / F1@5,Topic label,26.14 ± 0.06
+Table 4,KP20k / F1@5,Shuffled topic,26.07 ± 0.02
+Table 4,KP20k / F1@5,DWT-BART (keyphrases only),26.76 ± 0.16
+Table 4,KP20k / F1@5,DWT-BART,27.13 ± 0.13
+Table 4,KP20k / F1@M,BART,37.80 ± 0.19
+Table 4,KP20k / F1@M,Topic label,37.82 ± 0.12
+Table 4,KP20k / F1@M,Shuffled topic,37.77 ± 0.04
+Table 4,KP20k / F1@M,DWT-BART (keyphrases only),38.79 ± 0.17
+Table 4,KP20k / F1@M,DWT-BART,39.18 ± 0.06
+Table 4,Inspec / F1@5,BART,17.16 ± 0.59
+Table 4,Inspec / F1@5,Topic label,16.90 ± 0.58
+Table 4,Inspec / F1@5,Shuffled topic,16.92 ± 0.78
+Table 4,Inspec / F1@5,DWT-BART (keyphrases only),16.39 ± 0.39
+Table 4,Inspec / F1@5,DWT-BART,16.69 ± 0.02
+Table 4,Inspec / F1@M,BART,22.98 ± 0.74
+Table 4,Inspec / F1@M,Topic label,22.61 ± 0.61
+Table 4,Inspec / F1@M,Shuffled topic,22.79 ± 0.95
+Table 4,Inspec / F1@M,DWT-BART (keyphrases only),22.04 ± 0.50
+Table 4,Inspec / F1@M,DWT-BART,22.45 ± 0.32
+Table 4,Krapivin-400 / F1@5,BART,23.05 ± 0.11
+Table 4,Krapivin-400 / F1@5,Topic label,22.85 ± 0.51
+Table 4,Krapivin-400 / F1@5,Shuffled topic,22.54 ± 0.09
+Table 4,Krapivin-400 / F1@5,DWT-BART (keyphrases only),23.14 ± 1.17
+Table 4,Krapivin-400 / F1@5,DWT-BART,23.65 ± 0.69
+Table 4,Krapivin-400 / F1@M,BART,35.38 ± 0.69
+Table 4,Krapivin-400 / F1@M,Topic label,35.38 ± 0.65
+Table 4,Krapivin-400 / F1@M,Shuffled topic,35.23 ± 0.12
+Table 4,Krapivin-400 / F1@M,DWT-BART (keyphrases only),36.08 ± 1.22
+Table 4,Krapivin-400 / F1@M,DWT-BART,36.43 ± 0.90
+Table 4,Krapivin-397 / F1@5,BART,22.90 ± 0.12
+Table 4,Krapivin-397 / F1@5,Topic label,22.67 ± 0.49
+Table 4,Krapivin-397 / F1@5,Shuffled topic,22.49 ± 0.16
+Table 4,Krapivin-397 / F1@5,DWT-BART (keyphrases only),23.08 ± 1.14
+Table 4,Krapivin-397 / F1@5,DWT-BART,23.55 ± 0.76
+Table 4,Krapivin-397 / F1@M,BART,35.14 ± 0.70
+Table 4,Krapivin-397 / F1@M,Topic label,35.08 ± 0.64
+Table 4,Krapivin-397 / F1@M,Shuffled topic,35.15 ± 0.17
+Table 4,Krapivin-397 / F1@M,DWT-BART (keyphrases only),35.92 ± 1.14
+Table 4,Krapivin-397 / F1@M,DWT-BART,36.25 ± 0.95
+Table 4,NUS / F1@5,BART,29.14 ± 0.31
+Table 4,NUS / F1@5,Topic label,28.67 ± 0.21
+Table 4,NUS / F1@5,Shuffled topic,28.53 ± 0.67
+Table 4,NUS / F1@5,DWT-BART (keyphrases only),29.17 ± 0.87
+Table 4,NUS / F1@5,DWT-BART,28.93 ± 1.14
+Table 4,NUS / F1@M,BART,40.75 ± 0.46
+Table 4,NUS / F1@M,Topic label,40.05 ± 0.12
+Table 4,NUS / F1@M,Shuffled topic,40.10 ± 0.70
+Table 4,NUS / F1@M,DWT-BART (keyphrases only),40.65 ± 1.24
+Table 4,NUS / F1@M,DWT-BART,40.44 ± 1.43
+Table 4,SemEval-2010 / F1@5,BART,22.58 ± 0.63
+Table 4,SemEval-2010 / F1@5,Topic label,22.40 ± 0.69
+Table 4,SemEval-2010 / F1@5,Shuffled topic,22.40 ± 0.34
+Table 4,SemEval-2010 / F1@5,DWT-BART (keyphrases only),22.01 ± 0.59
+Table 4,SemEval-2010 / F1@5,DWT-BART,22.17 ± 0.57
+Table 4,SemEval-2010 / F1@M,BART,29.88 ± 1.05
+Table 4,SemEval-2010 / F1@M,Topic label,29.65 ± 0.77
+Table 4,SemEval-2010 / F1@M,Shuffled topic,30.08 ± 0.19
+Table 4,SemEval-2010 / F1@M,DWT-BART (keyphrases only),29.57 ± 0.27
+Table 4,SemEval-2010 / F1@M,DWT-BART,29.78 ± 0.74
+Table 8,KP20k / F1@5,BART,23.39 ± 0.08
+Table 8,KP20k / F1@5,Topic label,23.35 ± 0.01
+Table 8,KP20k / F1@5,Shuffled topic,23.29 ± 0.02
+Table 8,KP20k / F1@5,DWT-BART (keyphrases only),24.57 ± 0.11
+Table 8,KP20k / F1@5,DWT-BART,25.07 ± 0.05
+Table 8,KP20k / F1@M,BART,25.82 ± 0.07
+Table 8,KP20k / F1@M,Topic label,25.77 ± 0.08
+Table 8,KP20k / F1@M,Shuffled topic,25.75 ± 0.01
+Table 8,KP20k / F1@M,DWT-BART (keyphrases only),26.99 ± 0.14
+Table 8,KP20k / F1@M,DWT-BART,27.58 ± 0.05
+Table 8,Inspec / F1@5,BART,15.53 ± 0.50
+Table 8,Inspec / F1@5,Topic label,15.22 ± 0.52
+Table 8,Inspec / F1@5,Shuffled topic,15.29 ± 0.63
+Table 8,Inspec / F1@5,DWT-BART (keyphrases only),14.79 ± 0.46
+Table 8,Inspec / F1@5,DWT-BART,15.18 ± 0.07
+Table 8,Inspec / F1@M,BART,16.75 ± 0.58
+Table 8,Inspec / F1@M,Topic label,16.34 ± 0.60
+Table 8,Inspec / F1@M,Shuffled topic,16.48 ± 0.72
+Table 8,Inspec / F1@M,DWT-BART (keyphrases only),15.99 ± 0.56
+Table 8,Inspec / F1@M,DWT-BART,16.37 ± 0.04
+Table 8,Krapivin-400 / F1@5,BART,21.46 ± 0.15
+Table 8,Krapivin-400 / F1@5,Topic label,21.18 ± 0.24
+Table 8,Krapivin-400 / F1@5,Shuffled topic,20.97 ± 0.20
+Table 8,Krapivin-400 / F1@5,DWT-BART (keyphrases only),22.07 ± 1.00
+Table 8,Krapivin-400 / F1@5,DWT-BART,22.41 ± 0.42
+Table 8,Krapivin-400 / F1@M,BART,23.69 ± 0.15
+Table 8,Krapivin-400 / F1@M,Topic label,23.45 ± 0.24
+Table 8,Krapivin-400 / F1@M,Shuffled topic,23.10 ± 0.26
+Table 8,Krapivin-400 / F1@M,DWT-BART (keyphrases only),24.46 ± 1.07
+Table 8,Krapivin-400 / F1@M,DWT-BART,24.76 ± 0.37
+Table 8,Krapivin-397 / F1@5,BART,21.37 ± 0.16
+Table 8,Krapivin-397 / F1@5,Topic label,21.06 ± 0.23
+Table 8,Krapivin-397 / F1@5,Shuffled topic,20.95 ± 0.21
+Table 8,Krapivin-397 / F1@5,DWT-BART (keyphrases only),22.06 ± 0.99
+Table 8,Krapivin-397 / F1@5,DWT-BART,22.36 ± 0.47
+Table 8,Krapivin-397 / F1@M,BART,23.56 ± 0.17
+Table 8,Krapivin-397 / F1@M,Topic label,23.31 ± 0.26
+Table 8,Krapivin-397 / F1@M,Shuffled topic,23.08 ± 0.26
+Table 8,Krapivin-397 / F1@M,DWT-BART (keyphrases only),24.42 ± 1.04
+Table 8,Krapivin-397 / F1@M,DWT-BART,24.68 ± 0.42
+Table 8,NUS / F1@5,BART,23.34 ± 0.70
+Table 8,NUS / F1@5,Topic label,22.87 ± 0.81
+Table 8,NUS / F1@5,Shuffled topic,22.36 ± 0.33
+Table 8,NUS / F1@5,DWT-BART (keyphrases only),23.66 ± 0.52
+Table 8,NUS / F1@5,DWT-BART,23.60 ± 0.70
+Table 8,NUS / F1@M,BART,25.35 ± 0.70
+Table 8,NUS / F1@M,Topic label,24.82 ± 0.93
+Table 8,NUS / F1@M,Shuffled topic,24.34 ± 0.42
+Table 8,NUS / F1@M,DWT-BART (keyphrases only),25.79 ± 0.67
+Table 8,NUS / F1@M,DWT-BART,25.88 ± 0.84
+Table 8,SemEval-2010 / F1@5,BART,14.21 ± 0.25
+Table 8,SemEval-2010 / F1@5,Topic label,13.87 ± 0.66
+Table 8,SemEval-2010 / F1@5,Shuffled topic,13.92 ± 0.29
+Table 8,SemEval-2010 / F1@5,DWT-BART (keyphrases only),13.41 ± 0.36
+Table 8,SemEval-2010 / F1@5,DWT-BART,13.84 ± 0.40
+Table 8,SemEval-2010 / F1@M,BART,15.12 ± 0.23
+Table 8,SemEval-2010 / F1@M,Topic label,14.77 ± 0.72
+Table 8,SemEval-2010 / F1@M,Shuffled topic,14.84 ± 0.22
+Table 8,SemEval-2010 / F1@M,DWT-BART (keyphrases only),14.29 ± 0.38
+Table 8,SemEval-2010 / F1@M,DWT-BART,14.78 ± 0.41
+Table 5,KP20k,Docs.,"19,987"
+Table 5,KP20k,Avg. tokens,184.4
+Table 5,KP20k,PK per doc.,3.28
+Table 5,KP20k,AK per doc.,1.97
+Table 5,KP20k,AK share (%),37.6
+Table 5,Inspec,Docs.,500
+Table 5,Inspec,Avg. tokens,142.8
+Table 5,Inspec,PK per doc.,7.64
+Table 5,Inspec,AK per doc.,2.15
+Table 5,Inspec,AK share (%),22.0
+Table 5,Krapivin-400,Docs.,400
+Table 5,Krapivin-400,Avg. tokens,194.9
+Table 5,Krapivin-400,PK per doc.,3.22
+Table 5,Krapivin-400,AK per doc.,2.61
+Table 5,Krapivin-400,AK share (%),44.8
+Table 5,Krapivin-397,Docs.,397
+Table 5,Krapivin-397,Avg. tokens,194.5
+Table 5,Krapivin-397,PK per doc.,3.23
+Table 5,Krapivin-397,AK per doc.,2.61
+Table 5,Krapivin-397,AK share (%),44.7
+Table 5,NUS,Docs.,211
+Table 5,NUS,Avg. tokens,190.6
+Table 5,NUS,PK per doc.,5.25
+Table 5,NUS,AK per doc.,5.60
+Table 5,NUS,AK share (%),51.6
+Table 5,SemEval-2010,Docs.,100
+Table 5,SemEval-2010,Avg. tokens,212.8
+Table 5,SemEval-2010,PK per doc.,6.57
+Table 5,SemEval-2010,AK per doc.,8.25
+Table 5,SemEval-2010,AK share (%),55.7
+Table 6,KP20k / Present / P@M,BART,39.18
+Table 6,KP20k / Present / P@M,Topic label,39.21
+Table 6,KP20k / Present / P@M,Shuffled topic,39.27
+Table 6,KP20k / Present / P@M,DWT-BART (keyphrases only),40.43
+Table 6,KP20k / Present / P@M,DWT-BART,40.70
+Table 6,KP20k / Present / R@M,BART,36.52
+Table 6,KP20k / Present / R@M,Topic label,36.51
+Table 6,KP20k / Present / R@M,Shuffled topic,36.39
+Table 6,KP20k / Present / R@M,DWT-BART (keyphrases only),37.28
+Table 6,KP20k / Present / R@M,DWT-BART,37.77
+Table 6,KP20k / Absent / P@M,BART,5.57
+Table 6,KP20k / Absent / P@M,Topic label,5.52
+Table 6,KP20k / Absent / P@M,Shuffled topic,5.44
+Table 6,KP20k / Absent / P@M,DWT-BART (keyphrases only),7.30
+Table 6,KP20k / Absent / P@M,DWT-BART,7.83
+Table 6,KP20k / Absent / R@M,BART,4.57
+Table 6,KP20k / Absent / R@M,Topic label,4.55
+Table 6,KP20k / Absent / R@M,Shuffled topic,4.54
+Table 6,KP20k / Absent / R@M,DWT-BART (keyphrases only),6.25
+Table 6,KP20k / Absent / R@M,DWT-BART,6.78
+Table 6,Inspec / Present / P@M,BART,43.82
+Table 6,Inspec / Present / P@M,Topic label,43.34
+Table 6,Inspec / Present / P@M,Shuffled topic,43.07
+Table 6,Inspec / Present / P@M,DWT-BART (keyphrases only),43.38
+Table 6,Inspec / Present / P@M,DWT-BART,43.32
+Table 6,Inspec / Present / R@M,BART,15.58
+Table 6,Inspec / Present / R@M,Topic label,15.30
+Table 6,Inspec / Present / R@M,Shuffled topic,15.49
+Table 6,Inspec / Present / R@M,DWT-BART (keyphrases only),14.77
+Table 6,Inspec / Present / R@M,DWT-BART,15.15
+Table 6,Inspec / Absent / P@M,BART,2.34
+Table 6,Inspec / Absent / P@M,Topic label,2.51
+Table 6,Inspec / Absent / P@M,Shuffled topic,2.61
+Table 6,Inspec / Absent / P@M,DWT-BART (keyphrases only),2.52
+Table 6,Inspec / Absent / P@M,DWT-BART,2.93
+Table 6,Inspec / Absent / R@M,BART,1.85
+Table 6,Inspec / Absent / R@M,Topic label,2.20
+Table 6,Inspec / Absent / R@M,Shuffled topic,2.37
+Table 6,Inspec / Absent / R@M,DWT-BART (keyphrases only),2.24
+Table 6,Inspec / Absent / R@M,DWT-BART,2.40
+Table 6,Krapivin-400 / Present / P@M,BART,38.64
+Table 6,Krapivin-400 / Present / P@M,Topic label,39.13
+Table 6,Krapivin-400 / Present / P@M,Shuffled topic,38.97
+Table 6,Krapivin-400 / Present / P@M,DWT-BART (keyphrases only),39.66
+Table 6,Krapivin-400 / Present / P@M,DWT-BART,39.44
+Table 6,Krapivin-400 / Present / R@M,BART,32.65
+Table 6,Krapivin-400 / Present / R@M,Topic label,32.28
+Table 6,Krapivin-400 / Present / R@M,Shuffled topic,32.15
+Table 6,Krapivin-400 / Present / R@M,DWT-BART (keyphrases only),33.09
+Table 6,Krapivin-400 / Present / R@M,DWT-BART,33.86
+Table 6,Krapivin-400 / Absent / P@M,BART,8.47
+Table 6,Krapivin-400 / Absent / P@M,Topic label,7.92
+Table 6,Krapivin-400 / Absent / P@M,Shuffled topic,8.19
+Table 6,Krapivin-400 / Absent / P@M,DWT-BART (keyphrases only),9.47
+Table 6,Krapivin-400 / Absent / P@M,DWT-BART,9.95
+Table 6,Krapivin-400 / Absent / R@M,BART,6.21
+Table 6,Krapivin-400 / Absent / R@M,Topic label,5.88
+Table 6,Krapivin-400 / Absent / R@M,Shuffled topic,6.01
+Table 6,Krapivin-400 / Absent / R@M,DWT-BART (keyphrases only),7.40
+Table 6,Krapivin-400 / Absent / R@M,DWT-BART,7.03
+Table 6,Krapivin-397 / Present / P@M,BART,38.44
+Table 6,Krapivin-397 / Present / P@M,Topic label,38.89
+Table 6,Krapivin-397 / Present / P@M,Shuffled topic,38.94
+Table 6,Krapivin-397 / Present / P@M,DWT-BART (keyphrases only),39.47
+Table 6,Krapivin-397 / Present / P@M,DWT-BART,39.29
+Table 6,Krapivin-397 / Present / R@M,BART,32.38
+Table 6,Krapivin-397 / Present / R@M,Topic label,31.95
+Table 6,Krapivin-397 / Present / R@M,Shuffled topic,32.04
+Table 6,Krapivin-397 / Present / R@M,DWT-BART (keyphrases only),32.96
+Table 6,Krapivin-397 / Present / R@M,DWT-BART,33.67
+Table 6,Krapivin-397 / Absent / P@M,BART,8.54
+Table 6,Krapivin-397 / Absent / P@M,Topic label,7.98
+Table 6,Krapivin-397 / Absent / P@M,Shuffled topic,8.25
+Table 6,Krapivin-397 / Absent / P@M,DWT-BART (keyphrases only),9.54
+Table 6,Krapivin-397 / Absent / P@M,DWT-BART,10.03
+Table 6,Krapivin-397 / Absent / R@M,BART,6.26
+Table 6,Krapivin-397 / Absent / R@M,Topic label,5.92
+Table 6,Krapivin-397 / Absent / R@M,Shuffled topic,6.06
+Table 6,Krapivin-397 / Absent / R@M,DWT-BART (keyphrases only),7.45
+Table 6,Krapivin-397 / Absent / R@M,DWT-BART,7.08
+Table 6,NUS / Present / P@M,BART,59.74
+Table 6,NUS / Present / P@M,Topic label,59.44
+Table 6,NUS / Present / P@M,Shuffled topic,58.49
+Table 6,NUS / Present / P@M,DWT-BART (keyphrases only),59.02
+Table 6,NUS / Present / P@M,DWT-BART,59.04
+Table 6,NUS / Present / R@M,BART,30.92
+Table 6,NUS / Present / R@M,Topic label,30.20
+Table 6,NUS / Present / R@M,Shuffled topic,30.52
+Table 6,NUS / Present / R@M,DWT-BART (keyphrases only),31.01
+Table 6,NUS / Present / R@M,DWT-BART,30.76
+Table 6,NUS / Absent / P@M,BART,8.49
+Table 6,NUS / Absent / P@M,Topic label,9.46
+Table 6,NUS / Absent / P@M,Shuffled topic,8.09
+Table 6,NUS / Absent / P@M,DWT-BART (keyphrases only),8.43
+Table 6,NUS / Absent / P@M,DWT-BART,9.82
+Table 6,NUS / Absent / R@M,BART,4.21
+Table 6,NUS / Absent / R@M,Topic label,3.88
+Table 6,NUS / Absent / R@M,Shuffled topic,3.31
+Table 6,NUS / Absent / R@M,DWT-BART (keyphrases only),4.82
+Table 6,NUS / Absent / R@M,DWT-BART,6.21
+Table 6,SemEval-2010 / Present / P@M,BART,52.63
+Table 6,SemEval-2010 / Present / P@M,Topic label,51.25
+Table 6,SemEval-2010 / Present / P@M,Shuffled topic,52.99
+Table 6,SemEval-2010 / Present / P@M,DWT-BART (keyphrases only),51.67
+Table 6,SemEval-2010 / Present / P@M,DWT-BART,52.75
+Table 6,SemEval-2010 / Present / R@M,BART,20.86
+Table 6,SemEval-2010 / Present / R@M,Topic label,20.86
+Table 6,SemEval-2010 / Present / R@M,Shuffled topic,21.00
+Table 6,SemEval-2010 / Present / R@M,DWT-BART (keyphrases only),20.73
+Table 6,SemEval-2010 / Present / R@M,DWT-BART,20.76
+Table 6,SemEval-2010 / Absent / P@M,BART,8.08
+Table 6,SemEval-2010 / Absent / P@M,Topic label,7.61
+Table 6,SemEval-2010 / Absent / P@M,Shuffled topic,7.56
+Table 6,SemEval-2010 / Absent / P@M,DWT-BART (keyphrases only),6.33
+Table 6,SemEval-2010 / Absent / P@M,DWT-BART,7.22
+Table 6,SemEval-2010 / Absent / R@M,BART,1.91
+Table 6,SemEval-2010 / Absent / R@M,Topic label,1.73
+Table 6,SemEval-2010 / Absent / R@M,Shuffled topic,1.85
+Table 6,SemEval-2010 / Absent / R@M,DWT-BART (keyphrases only),1.57
+Table 6,SemEval-2010 / Absent / R@M,DWT-BART,1.94
+Table 7,KP20k / Absent,DWT-BART − BART,"+2.25 [+2.02, +2.48]"
+Table 7,KP20k / Absent,p (DWT-BART − BART),<0.001
+Table 7,KP20k / Absent,DWT-BART − topic label,"+2.28 [+2.05, +2.50]"
+Table 7,KP20k / Absent,p (DWT-BART − topic label),<0.001
+Table 7,KP20k / Absent,DWT-BART − keyphrases only,"+0.53 [+0.36, +0.70]"
+Table 7,KP20k / Absent,p (DWT-BART − keyphrases only),<0.001
+Table 7,KP20k / Present,DWT-BART − BART,"+1.38 [+1.09, +1.65]"
+Table 7,KP20k / Present,p (DWT-BART − BART),<0.001
+Table 7,KP20k / Present,DWT-BART − topic label,"+1.36 [+1.08, +1.64]"
+Table 7,KP20k / Present,p (DWT-BART − topic label),<0.001
+Table 7,KP20k / Present,DWT-BART − keyphrases only,"+0.39 [+0.16, +0.61]"
+Table 7,KP20k / Present,p (DWT-BART − keyphrases only),0.001
+Table 7,Inspec / Absent,DWT-BART − BART,"+0.57 [−0.20, +1.42]"
+Table 7,Inspec / Absent,p (DWT-BART − BART),0.169
+Table 7,Inspec / Absent,DWT-BART − topic label,"+0.29 [−0.43, +1.06]"
+Table 7,Inspec / Absent,p (DWT-BART − topic label),0.445
+Table 7,Inspec / Absent,DWT-BART − keyphrases only,"+0.27 [−0.31, +0.84]"
+Table 7,Inspec / Absent,p (DWT-BART − keyphrases only),0.357
+Table 7,Inspec / Present,DWT-BART − BART,"−0.53 [−1.63, +0.57]"
+Table 7,Inspec / Present,p (DWT-BART − BART),0.350
+Table 7,Inspec / Present,DWT-BART − topic label,"−0.16 [−1.33, +1.00]"
+Table 7,Inspec / Present,p (DWT-BART − topic label),0.797
+Table 7,Inspec / Present,DWT-BART − keyphrases only,"+0.41 [−0.57, +1.37]"
+Table 7,Inspec / Present,p (DWT-BART − keyphrases only),0.408
+Table 7,Krapivin-400 / Absent,DWT-BART − BART,"+1.06 [−0.31, +2.44]"
+Table 7,Krapivin-400 / Absent,p (DWT-BART − BART),0.129
+Table 7,Krapivin-400 / Absent,DWT-BART − topic label,"+1.49 [+0.17, +2.82]"
+Table 7,Krapivin-400 / Absent,p (DWT-BART − topic label),0.030
+Table 7,Krapivin-400 / Absent,DWT-BART − keyphrases only,"−0.07 [−1.15, +1.02]"
+Table 7,Krapivin-400 / Absent,p (DWT-BART − keyphrases only),0.890
+Table 7,Krapivin-400 / Present,DWT-BART − BART,"+1.05 [−1.14, +3.22]"
+Table 7,Krapivin-400 / Present,p (DWT-BART − BART),0.346
+Table 7,Krapivin-400 / Present,DWT-BART − topic label,"+1.06 [−0.94, +3.05]"
+Table 7,Krapivin-400 / Present,p (DWT-BART − topic label),0.308
+Table 7,Krapivin-400 / Present,DWT-BART − keyphrases only,"+0.35 [−1.33, +2.03]"
+Table 7,Krapivin-400 / Present,p (DWT-BART − keyphrases only),0.686
+Table 7,Krapivin-397 / Absent,DWT-BART − BART,"+1.07 [−0.33, +2.48]"
+Table 7,Krapivin-397 / Absent,p (DWT-BART − BART),0.129
+Table 7,Krapivin-397 / Absent,DWT-BART − topic label,"+1.50 [+0.19, +2.84]"
+Table 7,Krapivin-397 / Absent,p (DWT-BART − topic label),0.029
+Table 7,Krapivin-397 / Absent,DWT-BART − keyphrases only,"−0.07 [−1.18, +1.01]"
+Table 7,Krapivin-397 / Absent,p (DWT-BART − keyphrases only),0.889
+Table 7,Krapivin-397 / Present,DWT-BART − BART,"+1.11 [−1.05, +3.29]"
+Table 7,Krapivin-397 / Present,p (DWT-BART − BART),0.313
+Table 7,Krapivin-397 / Present,DWT-BART − topic label,"+1.17 [−0.85, +3.18]"
+Table 7,Krapivin-397 / Present,p (DWT-BART − topic label),0.250
+Table 7,Krapivin-397 / Present,DWT-BART − keyphrases only,"+0.33 [−1.34, +2.06]"
+Table 7,Krapivin-397 / Present,p (DWT-BART − keyphrases only),0.706
+Table 7,NUS / Absent,DWT-BART − BART,"+1.99 [−0.36, +4.53]"
+Table 7,NUS / Absent,p (DWT-BART − BART),0.109
+Table 7,NUS / Absent,DWT-BART − topic label,"+2.10 [−0.23, +4.58]"
+Table 7,NUS / Absent,p (DWT-BART − topic label),0.085
+Table 7,NUS / Absent,DWT-BART − keyphrases only,"+1.49 [−0.38, +3.52]"
+Table 7,NUS / Absent,p (DWT-BART − keyphrases only),0.127
+Table 7,NUS / Present,DWT-BART − BART,"−0.31 [−2.86, +2.33]"
+Table 7,NUS / Present,p (DWT-BART − BART),0.818
+Table 7,NUS / Present,DWT-BART − topic label,"+0.39 [−1.92, +2.80]"
+Table 7,NUS / Present,p (DWT-BART − topic label),0.743
+Table 7,NUS / Present,DWT-BART − keyphrases only,"−0.21 [−2.40, +2.01]"
+Table 7,NUS / Present,p (DWT-BART − keyphrases only),0.847
+Table 7,SemEval-2010 / Absent,DWT-BART − BART,"−0.03 [−1.29, +1.25]"
+Table 7,SemEval-2010 / Absent,p (DWT-BART − BART),0.954
+Table 7,SemEval-2010 / Absent,DWT-BART − topic label,"+0.24 [−0.95, +1.47]"
+Table 7,SemEval-2010 / Absent,p (DWT-BART − topic label),0.687
+Table 7,SemEval-2010 / Absent,DWT-BART − keyphrases only,"+0.54 [−0.25, +1.36]"
+Table 7,SemEval-2010 / Absent,p (DWT-BART − keyphrases only),0.200
+Table 7,SemEval-2010 / Present,DWT-BART − BART,"−0.10 [−2.23, +2.12]"
+Table 7,SemEval-2010 / Present,p (DWT-BART − BART),0.933
+Table 7,SemEval-2010 / Present,DWT-BART − topic label,"+0.13 [−1.99, +2.32]"
+Table 7,SemEval-2010 / Present,p (DWT-BART − topic label),0.902
+Table 7,SemEval-2010 / Present,DWT-BART − keyphrases only,"+0.21 [−2.02, +2.51]"
+Table 7,SemEval-2010 / Present,p (DWT-BART − keyphrases only),0.853
+Table 9,KP20k / Absent,BART,4.95
+Table 9,KP20k / Absent,Topic label (text),4.98
+Table 9,KP20k / Absent,Shuffled (text),4.92
+Table 9,KP20k / Absent,Topic emb.,4.93
+Table 9,KP20k / Absent,Shuffled emb.,5.03
+Table 9,KP20k / Present,BART,37.98
+Table 9,KP20k / Present,Topic label (text),37.77
+Table 9,KP20k / Present,Shuffled (text),37.81
+Table 9,KP20k / Present,Topic emb.,37.95
+Table 9,KP20k / Present,Shuffled emb.,37.90
+Table 9,Inspec / Absent,BART,2.12
+Table 9,Inspec / Absent,Topic label (text),2.79
+Table 9,Inspec / Absent,Shuffled (text),2.81
+Table 9,Inspec / Absent,Topic emb.,2.31
+Table 9,Inspec / Absent,Shuffled emb.,2.55
+Table 9,Inspec / Present,BART,23.80
+Table 9,Inspec / Present,Topic label (text),21.90
+Table 9,Inspec / Present,Shuffled (text),21.86
+Table 9,Inspec / Present,Topic emb.,23.22
+Table 9,Inspec / Present,Shuffled emb.,23.06
+Table 9,Krapivin-400 / Absent,BART,7.38
+Table 9,Krapivin-400 / Absent,Topic label (text),6.92
+Table 9,Krapivin-400 / Absent,Shuffled (text),7.30
+Table 9,Krapivin-400 / Absent,Topic emb.,6.40
+Table 9,Krapivin-400 / Absent,Shuffled emb.,6.76
+Table 9,Krapivin-400 / Present,BART,35.73
+Table 9,Krapivin-400 / Present,Topic label (text),34.89
+Table 9,Krapivin-400 / Present,Shuffled (text),35.12
+Table 9,Krapivin-400 / Present,Topic emb.,35.57
+Table 9,Krapivin-400 / Present,Shuffled emb.,35.32
+Table 9,Krapivin-397 / Absent,BART,7.43
+Table 9,Krapivin-397 / Absent,Topic label (text),6.98
+Table 9,Krapivin-397 / Absent,Shuffled (text),7.35
+Table 9,Krapivin-397 / Absent,Topic emb.,6.45
+Table 9,Krapivin-397 / Absent,Shuffled emb.,6.81
+Table 9,Krapivin-397 / Present,BART,35.52
+Table 9,Krapivin-397 / Present,Topic label (text),34.70
+Table 9,Krapivin-397 / Present,Shuffled (text),35.15
+Table 9,Krapivin-397 / Present,Topic emb.,35.40
+Table 9,Krapivin-397 / Present,Shuffled emb.,35.11
+Table 9,NUS / Absent,BART,6.21
+Table 9,NUS / Absent,Topic label (text),6.15
+Table 9,NUS / Absent,Shuffled (text),4.87
+Table 9,NUS / Absent,Topic emb.,5.57
+Table 9,NUS / Absent,Shuffled emb.,5.38
+Table 9,NUS / Present,BART,41.28
+Table 9,NUS / Present,Topic label (text),39.98
+Table 9,NUS / Present,Shuffled (text),40.45
+Table 9,NUS / Present,Topic emb.,40.30
+Table 9,NUS / Present,Shuffled emb.,40.48
+Table 9,SemEval-2010 / Absent,BART,2.90
+Table 9,SemEval-2010 / Absent,Topic label (text),2.81
+Table 9,SemEval-2010 / Absent,Shuffled (text),2.93
+Table 9,SemEval-2010 / Absent,Topic emb.,2.51
+Table 9,SemEval-2010 / Absent,Shuffled emb.,3.90
+Table 9,SemEval-2010 / Present,BART,29.00
+Table 9,SemEval-2010 / Present,Topic label (text),28.80
+Table 9,SemEval-2010 / Present,Shuffled (text),29.98
+Table 9,SemEval-2010 / Present,Topic emb.,29.91
+Table 9,SemEval-2010 / Present,Shuffled emb.,28.41
+Table 10,BART (no added text),Absent F1@M,5.02 ± 0.05
+Table 10,BART (no added text),Present F1@M,37.80 ± 0.19
+Table 10,BART (no added text),All F1@M,25.82 ± 0.07
+Table 10,BART (no added text),Coverage (%),–
+Table 10,"Random documents, keyphrases only",Absent F1@M,4.95 ± 0.09
+Table 10,"Random documents, keyphrases only",Present F1@M,37.85 ± 0.15
+Table 10,"Random documents, keyphrases only",All F1@M,25.82 ± 0.14
+Table 10,"Random documents, keyphrases only",Coverage (%),0.25
+Table 10,"Same topic, keyphrases only (DWT-BART without titles)",Absent F1@M,6.74 ± 0.05
+Table 10,"Same topic, keyphrases only (DWT-BART without titles)",Present F1@M,38.79 ± 0.17
+Table 10,"Same topic, keyphrases only (DWT-BART without titles)",All F1@M,26.99 ± 0.14
+Table 10,"Same topic, keyphrases only (DWT-BART without titles)",Coverage (%),19.2
+Table 10,"Unrestricted, keyphrases only",Absent F1@M,7.28 ± 0.07
+Table 10,"Unrestricted, keyphrases only",Present F1@M,39.06 ± 0.05
+Table 10,"Unrestricted, keyphrases only",All F1@M,27.33 ± 0.08
+Table 10,"Unrestricted, keyphrases only",Coverage (%),21.8
+Table 10,"Same topic, titles + keyphrases (DWT-BART)",Absent F1@M,7.26 ± 0.17
+Table 10,"Same topic, titles + keyphrases (DWT-BART)",Present F1@M,39.18 ± 0.06
+Table 10,"Same topic, titles + keyphrases (DWT-BART)",All F1@M,27.58 ± 0.05
+Table 10,"Same topic, titles + keyphrases (DWT-BART)",Coverage (%),19.2
+Table 10,"Unrestricted, titles + keyphrases",Absent F1@M,7.96 ± 0.14
+Table 10,"Unrestricted, titles + keyphrases",Present F1@M,39.39 ± 0.23
+Table 10,"Unrestricted, titles + keyphrases",All F1@M,27.98 ± 0.27
+Table 10,"Unrestricted, titles + keyphrases",Coverage (%),21.8
+Table 11,Faithfulness,BART,3.98
+Table 11,Faithfulness,DWT-BART,4.01
+Table 11,Faithfulness,Difference [95% CI],"+0.03 [−0.18, +0.25]"
+Table 11,Faithfulness,p,0.61
+Table 11,Faithfulness,KP20k diff. (p),−0.05 (0.95)
+Table 11,Faithfulness,Other diff. (p),+0.14 (0.50)
+Table 11,Faithfulness,α,0.42
+Table 11,Duplication*,BART,1.62
+Table 11,Duplication*,DWT-BART,1.58
+Table 11,Duplication*,Difference [95% CI],"−0.04 [−0.14, +0.05]"
+Table 11,Duplication*,p,0.63
+Table 11,Duplication*,KP20k diff. (p),−0.06 (0.20)
+Table 11,Duplication*,Other diff. (p),−0.01 (0.62)
+Table 11,Duplication*,α,−0.06
+Table 11,Semantic similarity*,BART,2.04
+Table 11,Semantic similarity*,DWT-BART,2.14
+Table 11,Semantic similarity*,Difference [95% CI],"+0.09 [−0.09, +0.28]"
+Table 11,Semantic similarity*,p,0.35
+Table 11,Semantic similarity*,KP20k diff. (p),+0.05 (0.62)
+Table 11,Semantic similarity*,Other diff. (p),+0.16 (0.43)
+Table 11,Semantic similarity*,α,0.13
+Table 11,Usefulness,BART,3.81
+Table 11,Usefulness,DWT-BART,3.71
+Table 11,Usefulness,Difference [95% CI],"−0.10 [−0.33, +0.13]"
+Table 11,Usefulness,p,0.45
+Table 11,Usefulness,KP20k diff. (p),−0.15 (0.42)
+Table 11,Usefulness,Other diff. (p),−0.03 (0.82)
+Table 11,Usefulness,α,0.41
+Table 12,"Present keyphrases, F1@5 / BART",KP20k,26.18
+Table 12,"Present keyphrases, F1@5 / BART",Inspec,17.16
+Table 12,"Present keyphrases, F1@5 / BART",Krapivin,23.05
+Table 12,"Present keyphrases, F1@5 / BART",NUS,29.14
+Table 12,"Present keyphrases, F1@5 / BART",SemEval-2010,22.58
+Table 12,"Present keyphrases, F1@5 / DWT-BART",KP20k,27.13
+Table 12,"Present keyphrases, F1@5 / DWT-BART",Inspec,16.69
+Table 12,"Present keyphrases, F1@5 / DWT-BART",Krapivin,23.65
+Table 12,"Present keyphrases, F1@5 / DWT-BART",NUS,28.93
+Table 12,"Present keyphrases, F1@5 / DWT-BART",SemEval-2010,22.17
+Table 12,"Present keyphrases, F1@M / BART",KP20k,37.80
+Table 12,"Present keyphrases, F1@M / BART",Inspec,22.98
+Table 12,"Present keyphrases, F1@M / BART",Krapivin,35.38
+Table 12,"Present keyphrases, F1@M / BART",NUS,40.75
+Table 12,"Present keyphrases, F1@M / BART",SemEval-2010,29.88
+Table 12,"Present keyphrases, F1@M / DWT-BART",KP20k,39.18
+Table 12,"Present keyphrases, F1@M / DWT-BART",Inspec,22.45
+Table 12,"Present keyphrases, F1@M / DWT-BART",Krapivin,36.43
+Table 12,"Present keyphrases, F1@M / DWT-BART",NUS,40.44
+Table 12,"Present keyphrases, F1@M / DWT-BART",SemEval-2010,29.78
+Table 12,"Absent keyphrases, F1@5 / BART",KP20k,2.73
+Table 12,"Absent keyphrases, F1@5 / BART",Inspec,1.24
+Table 12,"Absent keyphrases, F1@5 / BART",Krapivin,4.35
+Table 12,"Absent keyphrases, F1@5 / BART",NUS,3.58
+Table 12,"Absent keyphrases, F1@5 / BART",SemEval-2010,2.33
+Table 12,"Absent keyphrases, F1@5 / DWT-BART",KP20k,4.11
+Table 12,"Absent keyphrases, F1@5 / DWT-BART",Inspec,1.47
+Table 12,"Absent keyphrases, F1@5 / DWT-BART",Krapivin,5.00
+Table 12,"Absent keyphrases, F1@5 / DWT-BART",NUS,4.80
+Table 12,"Absent keyphrases, F1@5 / DWT-BART",SemEval-2010,2.36
+Table 12,"Absent keyphrases, F1@M / BART",KP20k,5.02
+Table 12,"Absent keyphrases, F1@M / BART",Inspec,2.06
+Table 12,"Absent keyphrases, F1@M / BART",Krapivin,7.17
+Table 12,"Absent keyphrases, F1@M / BART",NUS,5.61
+Table 12,"Absent keyphrases, F1@M / BART",SemEval-2010,3.09
+Table 12,"Absent keyphrases, F1@M / DWT-BART",KP20k,7.26
+Table 12,"Absent keyphrases, F1@M / DWT-BART",Inspec,2.63
+Table 12,"Absent keyphrases, F1@M / DWT-BART",Krapivin,8.23
+Table 12,"Absent keyphrases, F1@M / DWT-BART",NUS,7.60
+Table 12,"Absent keyphrases, F1@M / DWT-BART",SemEval-2010,3.06

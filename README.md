@@ -20,7 +20,8 @@ Code for the paper
 
 Retrieval indices, test inputs, all predictions, statistics, the fitted BERTopic model and the six final
 checkpoints are in the Kaggle dataset
-[darrellsatriano/dwt-bart-kpg](https://www.kaggle.com/datasets/darrellsatriano/dwt-bart-kpg).
+[darrellsatriano/dwt-bart-kpg](https://www.kaggle.com/datasets/darrellsatriano/dwt-bart-kpg) (version 2 goes with
+release v1.1 of this repository; see `CHANGELOG.md`).
 This repository contains code only.
 
 ## Method in one paragraph
@@ -75,7 +76,11 @@ the same-topic restriction. As reported in the paper, it scores higher than DWT-
 7.96 vs 7.26); `g5t` is also higher on present and all keyphrases, `g5` is lower on these two.
 
 Inspec, Krapivin (400 and 397), NUS and SemEval-2010 results, P/R/F1 @5 and @M, the paired bootstrap tests and the
-leakage-sensitivity analysis are in `stats/` of the Kaggle dataset.
+leakage-sensitivity analysis are in `stats/` of the Kaggle dataset. Which folder matches the revised paper:
+`stats/retr9_stats_v2/` (Kaggle version 2) for Inspec, Krapivin-400/397, NUS and SemEval-2010, and `stats/retr9_stats/`
+for KP20k. The small-set rows of `stats/retr9_stats/` are kept unchanged as the record of the version 1 predictions
+(the paper before the revision); they differ from `stats/retr9_stats_v2/` only in the rows that involve DWT-BART
+(`st5t`). `python audit/run_audit.py --stats-small-sets` recomputes `stats/retr9_stats_v2/` (see "Auditing the paper").
 
 ## Pipeline
 
@@ -207,6 +212,60 @@ python <repo>/human_eval/analyse_ratings.py
 
 Check done before release: the first command gives KP20k absent F1@M = 0.072017 for st5t seed 1234, and the
 bootstrap gives st5t - ori = +0.022480 [0.019624, 0.025331], p = 0.0001, identical to `stats/retr9_stats/`.
+
+## Auditing the paper
+
+One command recomputes every value of Tables 3-11 and the BART / DWT-BART rows of Table 12 from the released
+predictions (Kaggle dataset version 2) and compares it with the printed value (requirements: numpy, scipy, nltk;
+CPU only, about 10 minutes, most of it for the paired bootstrap of Table 7):
+
+```bash
+python audit/run_audit.py --data <kaggle dataset folder> --out audit_out
+# optional: --kp20k-train-ori <kp20k_train_ori_v2.json> for the coverage column of Table 10
+#           (rebuilt by data_prep/t5v2_build_conditions.py; the column is skipped without it)
+#           --stats-small-sets: also write the stats files of the four small test sets
+#           (format of stats/retr9_stats/; = stats/retr9_stats_v2/ of Kaggle version 2)
+python -m pytest tests/ -q
+```
+
+`run_audit.py` scores each prediction file with `evaluation/evaluate.py` through the per-document replica in
+`evaluation/paired_bootstrap.py` (present/absent decided on the original title and abstract, `<peos>` removed as in
+`evaluation/evaluate_nopeos.py`, macro P/R, F1 = F1(mean P, mean R)), builds Tables 3-11 and the rows of this
+study in Table 12 (Table 7: paired bootstrap, 10,000 resamples, `numpy.random.default_rng(12345)`, pooled over the
+three seeds; Table 11: 10,000 article resamples with `default_rng(0)`, Wilcoxon signed-rank test over articles, Krippendorff's alpha, ordinal), and prints every
+number that differs from `audit/published_values.csv` by more than 0.005. It writes to `--out`:
+`AUDIT_REPORT.md`, `computed_values.csv`, `comparison.csv` (printed vs computed, cell by cell),
+`neighbours_kp20k_test.csv.gz` and `neighbours_small_sets.csv.gz` (the five retrieved training documents of every
+test document and condition, as rows of the KP20k training split and their ids; `r5` on the small test sets: the
+random draws regenerated with `default_rng([2026, set index])` as in `retrieval/build_retrieval_data.py`, which rebuild
+the released `r5` inputs exactly), and `exclusions_test.csv.gz`
+(candidates removed by the near-duplicate rules, cosine >= 0.95 or identical title, before the fifth neighbour).
+
+Files in `audit/`:
+- `published_values.csv`: the values of the revised paper (release v1.1, Kaggle version 2).
+  `published_values_v1.0.csv`: the values before the shared-neighbour fix of the small test sets, i.e. of the paper
+  before the revision (use it with the predictions of Kaggle version 1).
+- `datasets_pinned.json`: Hugging Face commit of `memray/kp20k`, `memray/inspec`, `memray/krapivin`, `memray/nus`,
+  `memray/semeval` and md5/record counts of the files our inputs were built from; the external baseline's model and
+  training-data revisions.
+- `krapivin400_ids.txt` (the first 400 documents of the memray Krapivin test file), `krapivin397_ids.txt` and
+  `krapivin397_removed_ids.txt` (the 3 documents that are also in the BERTopic corpus).
+- `run_configuration.csv`: every training run of the paper with machine, start time, steps, run time, GPU (where
+  logged), transformers and Python versions, and the training arguments read from `training_args.bin`.
+- `data/neighbours_small_sets.json`, `data/exclusions_test.csv.gz`: inputs of the neighbour/exclusion files above.
+
+`wcss_series.csv` (repository root) is the WCSS curve of the k-means elbow search with the Kneedle values of
+Appendix B (knee at k = 65).
+
+Table 5, SemEval-2010, absent keyphrases per document: the version before the revision printed 8.26, the revised
+paper prints 8.25, the value the audit counts. One SemEval-2010 test document has no keyphrase at all, and
+`evaluate.py`'s target parsing turns it into one empty absent target; 8.26 counted that target. With
+`published_values_v1.0.csv` the audit reports this cell as its one difference and explains it. Scores are not
+affected (the empty target never matches; see `tests/test_scoring.py`).
+
+`tests/test_scoring.py` fixes the behaviour of the scorer on small cases: punctuation attached to a word, the
+`<peos>` separator, empty prediction and reference sets, duplicates after stemming, the F1 aggregation, the padding
+of F1@5, and agreement of the per-document replica with the `evaluate_nopeos.py` command line.
 
 ## Settings
 

@@ -1,0 +1,27 @@
+condition,seed,machine,started,run_folder,global_step,epoch,train_runtime_s,train_gpu_hours,gpu,transformers,python,learning_rate,per_device_train_batch_size,gradient_accumulation_steps,num_train_epochs,warmup_steps,lr_scheduler_type,fp16,training_args_seed
+ori,1234,PC3,20261013-2136,20261013-2136_kp20k_ori_v3_bart-base_lr6e-5_polynomial_seed1234_pc3,80340,15.0,74039.9092,20.567,1x RTX 4070 12GB (PC3),4.57.3,,6e-05,6,16,15.0,100,polynomial,True,1234
+ori,42,PC3,20261017-0008,20261017-0008_kp20k_ori_v3_bart-base_lr6e-5_polynomial_seed42_pc3,80340,15.0,72911.0904,20.253,1x RTX 4070 12GB (PC3),4.57.3,3.12,6e-05,6,16,15.0,100,polynomial,True,42
+ori,2024,PC4,20261014-2129,20261014-2129_kp20k_ori_v3_bart-base_lr6e-5_polynomial_seed2024_pc4,80340,15.0,47582.0911,,not recorded,4.57.3,,6e-05,6,16,15.0,100,polynomial,True,2024
+topic,1234,PC3,20261014-1831,20261014-1831_kp20k_topic_v3_bart-base_lr6e-5_polynomial_seed1234_pc3,80340,15.0,46669.4562,,not recorded,4.57.3,,6e-05,6,16,15.0,100,polynomial,True,1234
+topic,42,PC3,20261017-2042,20261017-2042_kp20k_topic_v3_bart-base_lr6e-5_polynomial_seed42_pc3,80340,15.0,74412.5337,20.67,1x RTX 4070 12GB (PC3),4.57.3,3.12,6e-05,6,16,15.0,100,polynomial,True,42
+topic,2024,PC4,20261016-0310,20261016-0310_kp20k_topic_v3_bart-base_lr6e-5_polynomial_seed2024_pc4,80340,15.0,71595.3559,19.888,1x NVIDIA GeForce RTX 4070 (PC4),4.57.3,3.11,6e-05,6,16,15.0,100,polynomial,True,2024
+shuffled,1234,PC3,20261016-0300,20261016-0300_kp20k_shuffled_v3_bart-base_lr6e-5_polynomial_seed1234_pc3,80340,15.0,74801.4829,20.778,1x RTX 4070 12GB (PC3),4.57.3,3.12,6e-05,6,16,15.0,100,polynomial,True,1234
+shuffled,42,PC4,20261017-1933,20261017-1933_kp20k_shuffled_v3_bart-base_lr6e-5_polynomial_seed42_pc4,80340,15.0,71612.1485,19.892,1x NVIDIA GeForce RTX 4070 (PC4),4.57.3,3.11,6e-05,6,16,15.0,100,polynomial,True,42
+shuffled,2024,PC4,20261016-2322,20261016-2322_kp20k_shuffled_v3_bart-base_lr6e-5_polynomial_seed2024_pc4,80340,15.0,71523.8818,19.868,1x NVIDIA GeForce RTX 4070 (PC4),4.57.3,3.11,6e-05,6,16,15.0,100,polynomial,True,2024
+r5,1234,PC4,20261021-1208,20261021-1208_kp20k_retr_r5_pilot_bart-base_lr6e-5_polynomial_seed1234_pc4,80340,15.0,78910.662,21.92,not recorded,4.57.3,3.11,6e-05,6,16,15.0,100,polynomial,True,1234
+r5,42,PC3,20261023-1321,20261023-1321_kp20k_retr_r5_pilot_bart-base_lr6e-5_polynomial_seed42_pc3,80340,15.0,81970.0753,22.769,not recorded,4.57.3,3.12,6e-05,6,16,15.0,100,polynomial,True,42
+r5,2024,PC4,20261023-1256,20261023-1256_kp20k_retr_r5_pilot_bart-base_lr6e-5_polynomial_seed2024_pc4,80340,15.0,79152.966,21.987,not recorded,4.57.3,3.11,6e-05,6,16,15.0,100,polynomial,True,2024
+st5,1234,PC3,20261024-1231,20261024-1231_kp20k_retr_st5_pilot_bart-base_lr6e-5_polynomial_seed1234_pc3,80340,15.0,81548.3061,22.652,not recorded,4.57.3,3.12,6e-05,6,16,15.0,100,polynomial,True,1234
+st5,42,PC3,20261025-2219,20261025-2219_kp20k_retr_st5_pilot_bart-base_lr6e-5_polynomial_seed42_pc3,80340,15.0,81492.1276,22.637,not recorded,4.57.3,3.12,6e-05,6,16,15.0,100,polynomial,True,42
+st5,2024,PC4,20261025-2230,20261025-2230_kp20k_retr_st5_pilot_bart-base_lr6e-5_polynomial_seed2024_pc4,80340,15.0,78540.4089,21.817,not recorded,4.57.3,3.11,6e-05,6,16,15.0,100,polynomial,True,2024
+st5t,1234,PC4,20261029-2244,20261029-2244_kp20k_retr_st5t_pilot_bart-base_lr6e-5_polynomial_seed1234_pc4,80340,15.0,86853.1766,24.126,not recorded,4.57.3,3.11,6e-05,6,16,15.0,100,polynomial,True,1234
+st5t,42,PC5,20261030-0957,20261030-0957_kp20k_retr_st5t_pilot_bart-base_lr6e-5_polynomial_seed42_pc5,80340,15.0,120209.5437,33.392,not recorded,4.57.3,,6e-05,6,16,15.0,100,polynomial,True,42
+st5t,2024,PC4,20261030-2324,20261030-2324_kp20k_retr_st5t_pilot_bart-base_lr6e-5_polynomial_seed2024_pc4,80340,15.0,86692.3147,24.081,not recorded,4.57.3,3.11,6e-05,6,16,15.0,100,polynomial,True,2024
+g5,1234,PC3,20261021-1159,20261021-1159_kp20k_retr_g5_pilot_bart-base_lr6e-5_polynomial_seed1234_pc3,80340,15.0,82874.0452,23.021,not recorded,4.57.3,3.12,6e-05,6,16,15.0,100,polynomial,True,1234
+g5,42,PC3,20261022-1422,20261022-1422_kp20k_retr_g5_pilot_bart-base_lr6e-5_polynomial_seed42_pc3,80340,15.0,81318.724,22.589,not recorded,4.57.3,3.12,6e-05,6,16,15.0,100,polynomial,True,42
+g5,2024,PC4,20261022-1440,20261022-1440_kp20k_retr_g5_pilot_bart-base_lr6e-5_polynomial_seed2024_pc4,80340,15.0,78739.3167,21.872,not recorded,4.57.3,3.11,6e-05,6,16,15.0,100,polynomial,True,2024
+g5t,1234,PC3,20261027-1142,20261027-1142_kp20k_retr_g5t_pilot_bart-base_lr6e-5_polynomial_seed1234_pc3,80340,15.0,89632.7577,24.898,not recorded,4.57.3,3.12,6e-05,6,16,15.0,100,polynomial,True,1234
+g5t,42,PC5,20261028-1630,20261028-1630_kp20k_retr_g5t_pilot_bart-base_lr6e-5_polynomial_seed42_pc5,80340,15.0,119865.7504,33.296,not recorded,4.57.3,,6e-05,6,16,15.0,100,polynomial,True,42
+g5t,2024,PC3,20261029-1610,20261029-1610_kp20k_retr_g5t_pilot_bart-base_lr6e-5_polynomial_seed2024_pc3,80340,15.0,89975.7656,24.993,not recorded,4.57.3,3.12,6e-05,6,16,15.0,100,polynomial,True,2024
+topic_emb,1234,PC3,20261019-1016,20261019-1016_kp20k_topic_emb_pilot_bart-base_lr6e-5_polynomial_seed1234_pc3,80340,15.0,73384.3104,20.385,not recorded,4.57.3,3.12,6e-05,6,16,15.0,100,polynomial,True,1234
+shuffled_emb,1234,PC4,20261019-1016,20261019-1016_kp20k_shuffled_emb_pilot_bart-base_lr6e-5_polynomial_seed1234_pc4,80340,15.0,69748.1724,19.374,not recorded,4.57.3,3.11,6e-05,6,16,15.0,100,polynomial,True,1234

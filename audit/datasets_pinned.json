@@ -1,0 +1,134 @@
+{
+ "memray/kp20k": {
+  "hf_commit": "4b619bc005616bb21a040001500f322fc37582e1",
+  "hf_last_modified": "2022-12-31T05:02:43.000Z",
+  "hf_commits": [
+   {
+    "id": "4b619bc005616bb21a040001500f322fc37582e1",
+    "date": "2022-12-31T05:02:43.000Z",
+    "title": "Upload 3 files"
+   },
+   {
+    "id": "6b10ba4fb982b6d4c25a5a3755a8f66248fd9afc",
+    "date": "2022-12-31T04:55:50.000Z",
+    "title": "initial commit"
+   }
+  ],
+  "local_files": [
+   {
+    "file": "kp20k_project/datasets/train.json",
+    "md5": "ca31ce02c7ba601a55f120fc4adecd89",
+    "records": 514154
+   },
+   {
+    "file": "kp20k_project/datasets/valid.json",
+    "md5": "0a862cab39b9b6b5fef2625e2b7efded",
+    "records": 19992
+   },
+   {
+    "file": "kp20k_project/datasets/test.json",
+    "md5": "a2ceec9ff02a351e35b7cab9af745439",
+    "records": 19987
+   }
+  ]
+ },
+ "memray/inspec": {
+  "hf_commit": "ec922df510368d1bab299d0ec8ba1611aae282bc",
+  "hf_last_modified": "2022-12-31T06:12:06.000Z",
+  "hf_commits": [
+   {
+    "id": "ec922df510368d1bab299d0ec8ba1611aae282bc",
+    "date": "2022-12-31T06:12:06.000Z",
+    "title": "Upload 2 files"
+   },
+   {
+    "id": "36ae732364f9a545a6741833bf0dc48e969aabb8",
+    "date": "2022-12-31T06:11:50.000Z",
+    "title": "initial commit"
+   }
+  ],
+  "local_files": [
+   {
+    "file": "kp20k_project/datasets/inspec/test.json",
+    "md5": "279ec286d67ac32a1b31565059e44d6f",
+    "records": 500
+   }
+  ]
+ },
+ "memray/krapivin": {
+  "hf_commit": "fe87f812b9a00aec590b6ec98726d5357db07c73",
+  "hf_last_modified": "2022-12-31T06:14:07.000Z",
+  "hf_commits": [
+   {
+    "id": "fe87f812b9a00aec590b6ec98726d5357db07c73",
+    "date": "2022-12-31T06:14:07.000Z",
+    "title": "Upload 2 files"
+   },
+   {
+    "id": "05ef0cc8111160cd6c1c17722df22330ce1659a6",
+    "date": "2022-12-31T06:13:03.000Z",
+    "title": "initial commit"
+   }
+  ],
+  "local_files": [
+   {
+    "file": "kp20k_project/datasets/krapivin/test.json",
+    "md5": "8d61572d060cc75b6262decd6b730bd9",
+    "records": 460
+   }
+  ]
+ },
+ "memray/nus": {
+  "hf_commit": "53b90ea8af7313b1807141b626dd21b178903418",
+  "hf_last_modified": "2022-12-31T06:15:39.000Z",
+  "hf_commits": [
+   {
+    "id": "53b90ea8af7313b1807141b626dd21b178903418",
+    "date": "2022-12-31T06:15:39.000Z",
+    "title": "Upload test.json"
+   },
+   {
+    "id": "1afc6bd7fc7b6d9199879cb95960f49698a33cda",
+    "date": "2022-12-31T06:15:13.000Z",
+    "title": "initial commit"
+   }
+  ],
+  "local_files": [
+   {
+    "file": "kp20k_project/datasets/nus/test.json",
+    "md5": "8034e75bc289a5aff2f752b0760c117a",
+    "records": 211
+   }
+  ]
+ },
+ "memray/semeval": {
+  "hf_commit": "b14b2a355d25bdcb6dbecb7426f0b2a75605a55c",
+  "hf_last_modified": "2022-12-31T06:16:14.000Z",
+  "hf_commits": [
+   {
+    "id": "b14b2a355d25bdcb6dbecb7426f0b2a75605a55c",
+    "date": "2022-12-31T06:16:14.000Z",
+    "title": "Upload 2 files"
+   },
+   {
+    "id": "7013ae821402a21705316bdbffda9098fd9d60c4",
+    "date": "2022-12-31T06:15:55.000Z",
+    "title": "initial commit"
+   }
+  ],
+  "local_files": [
+   {
+    "file": "kp20k_project/datasets/semeval/test.json",
+    "md5": "447e16ff870613a5d6bde210ac99260d",
+    "records": 100
+   }
+  ]
+ },
+ "note": "Our inputs were built from local copies of the memray releases downloaded in May 2026. hf_commit is the current head of the dataset repository on the date of this file; if hf_last_modified is earlier than May 2026, it is the revision that was downloaded. The md5 of the local files identifies them exactly.",
+ "external_baseline": {
+  "model": "taln-ls2n/bart-large-kp20k",
+  "revision": "393061cafec6fb306f83785dc11984fe3ead035d",
+  "training_data": "taln-ls2n/kp20k",
+  "training_data_revision": "4b51f4dae6b6ad746445f05059d6793c1f6ea988"
+ }
+}
